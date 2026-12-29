@@ -9,6 +9,7 @@ A program for Windows and Mac that watches the market, runs trading strategies w
 | Mac, Apple silicon or Intel, macOS 13.5 or newer | **[MCP Trader for Mac](../../releases/latest/download/MCP-Trader-Mac.zip)** |
 
 - You need your own Robinhood sign-in. Paper trading, back tests and 1 saved strategy are free. A license key adds real money and as many strategies as you like. The same kind of key works on both.
+- Currencies (forex) also need a license key, plus your own OANDA account and its API token. You can use OANDA's practice account, which is pretend money.
 - The SHA-256 fingerprints are on the [release page](../../releases/latest).
 
 ### Windows
@@ -33,6 +34,6 @@ On the AI Models tab you can connect the Claude desktop app, OpenAI's desktop ap
 MCP Trader checks this page once a day, and you can check any time on the Controls tab. When there is a new version, it shows an Update button. It only installs updates signed by the seller, and never while the market is open. Your strategies, history and sign-ins stay as they are.
 
 ## Before you use real money
-Options can lose everything you paid for them. Pretend and past results do not show what will happen next. This is a tool, not financial advice. MCP Trader is independent and is not connected to or approved by Robinhood or any other broker.
+Options can lose everything you paid for them. Forex uses borrowed money, so losses grow as fast as gains, and prices can jump past a stop. OANDA's agreement has its own rules for automatic trading, so read them first. Pretend and past results do not show what will happen next. This is a tool, not financial advice. MCP Trader is independent and is not connected to or approved by Robinhood, OANDA or any other broker.
 
 This page holds only downloads. It does not hold the source code.
